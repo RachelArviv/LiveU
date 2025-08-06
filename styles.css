@@ -1,0 +1,56 @@
+/*
+ * Stylesheet for the welfare activity website.
+ *
+ * The layout centres the content on the page, uses RTL directionality
+ * for Hebrew text and provides simple styling for the logo, description
+ * and video player. Colours and spacing can be adjusted to match your
+ * company's branding.
+ */
+
+/* Use a basic, legible font and reset margins */
+body {
+  font-family: "Arial", "Helvetica Neue", Helvetica, sans-serif;
+  background-color: #f9f9f9;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  direction: rtl;
+}
+
+/* Container that holds all content */
+.container {
+  text-align: center;
+  max-width: 700px;
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Logo styling: constrains width while maintaining aspect ratio */
+.logo {
+  max-width: 250px;
+  width: 100%;
+  height: auto;
+  margin-bottom: 24px;
+}
+
+/* Description text styling */
+.description {
+  font-size: 1.2rem;
+  line-height: 1.5;
+  color: #333;
+  margin-bottom: 24px;
+}
+
+/* Video player styling */
+.video-player {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  background-color: #000;
+}
